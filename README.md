@@ -239,4 +239,17 @@ Autre combinaison : 2,01 pour la Titan, plus 2,01 par petite Link et 4,032 par g
 - Tout le reste est inchangé : tes cartes continuent de fonctionner sans modification.
 
 ## Licence
-MIT
+
+© 2026 **Biwaire** · [CC BY-NC-SA 4.0](LICENSE) (code, images et textes)
+
+- ✅ **Utiliser, modifier et repartager** gratuitement.
+- ✍️ **Citer Biwaire**, avec un lien vers ce dépôt, et **indiquer ce que vous avez modifié**.
+- 🔁 Une version modifiée doit rester sous **la même licence** (CC BY-NC-SA 4.0).
+- 🚫 **Pas de revente** ni d'usage commercial, sous aucune forme.
+- Utilise l'intégration [izypower_titan](https://github.com/khirale/izypower_titan), projet séparé avec sa propre licence.
+- Les marques (Zendure, Izypower / Isypower…) restent à leurs propriétaires. Projet communautaire non officiel, gratuit et sans but lucratif, fait sur notre temps libre.
+- Aucune garantie : fourni tel quel, chacun l'utilise sous sa propre responsabilité.
+
+## Assistance
+
+Seule la **version officielle** de ce dépôt est suivie. Si vous avez modifié le code, vérifiez d'abord que le problème existe aussi avec la version officielle non modifiée avant de le signaler : les versions modifiées par d'autres ne sont pas prises en charge.
