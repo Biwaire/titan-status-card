@@ -28,10 +28,12 @@ Version 2.0 : entrées PV de la Titan (`pv`), vert de la barre et de la courbe a
 
 ## Installation
 
-### Avec HACS (dépôt personnalisé)
-1. HACS → menu ⋮ → **Dépôts personnalisés**.
-2. Ajoute l'adresse de ce dépôt, type **Tableau de bord** (*Dashboard*).
-3. Installe **Titan Status Card**, puis recharge la page en vidant le cache.
+### Avec le Marketplace (Home Assistant 2026.11 et plus)
+1. Paramètres → **Marketplace** → **Ajouter depuis un lien**.
+2. Colle `https://github.com/Biwaire/titan-status-card`, type **Tableau de bord**.
+3. Installe **Titan Status Card**, puis recharge la page en vidant le cache (Ctrl + F5 ou l'application).
+
+> Home Assistant 2026.10 ou plus ancien : HACS → ⋮ → **Dépôts personnalisés**, même adresse, type **Tableau de bord**.
 
 ### À la main
 1. Copie `titan-status-card.js` dans `/config/www/`.
